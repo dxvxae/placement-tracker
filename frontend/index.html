@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Placement Tracker</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Main Application Container -->
+    <div class="app-container">
+
+       <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-top">
+                <h2>Placement Tracker</h2>
+
+                <button
+                    id="theme-toggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Switch to dark mode"
+                    title="Switch theme"
+                >
+                    <span class="theme-icon light-icon">🌻</span>
+                    <!-- <span class="theme-icon light-icon">☾</span> -->
+                    <!-- <span class="theme-icon dark-icon">☀</span> -->
+                    <span class="theme-icon dark-icon">🌜</span>
+                </button>
+            </div>
+
+            <p>Student Workspace</p>
+
+        </div>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+
+                <button class="nav-item active" data-page="dashboard">
+                    Dashboard
+                </button>
+
+                <button class="nav-item" data-page="applications">
+                    My Applications
+                </button>
+
+                <button class="nav-item" data-page="add-application">
+                    Add Application
+                </button>
+
+                <button class="nav-item" data-page="schedule">
+                    Interview Schedule
+                </button>
+
+                <button class="nav-item" data-page="analytics">
+                    Analytics
+                </button>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="header">
+
+                <div>
+                    <h1 id="page-title">Dashboard</h1>
+                    <p id="page-description">
+                        Overview of your placement activities
+                    </p>
+                </div>
+
+            </header>
+
+
+            <!-- Page Content -->
+            <section id="page-content">
+
+                <h2>Welcome to Placement Tracker</h2>
+
+                <p>
+                    Manage your placement applications
+                    and track your progress in one place.
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
