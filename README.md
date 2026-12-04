@@ -127,3 +127,21 @@ Placement Tracker provides a centralized platform for students to organize and m
 By combining application management, interview scheduling, dashboard insights, and analytics, the project aims to make the placement preparation process more organized and efficient.
 
 The project also demonstrates the practical integration of frontend technologies, Python Flask, and SQLite database management.
+
+
+## Application Screenshots
+
+### Dashboard
+![Placement Tracker Dashboard](screenshots/dashboard-light-theme.png)
+
+### My Applications
+![My Applications](screenshots/my-applications.png)
+
+### Interview Schedule
+![Interview Schedule](screenshots/interview-schedule.png)
+
+### Analytics
+![Placement Analytics](screenshots/analytics.png)
+
+### Dark Theme
+![Dark Theme](screenshots/dashboard.png)
