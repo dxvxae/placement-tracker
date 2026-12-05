@@ -134,6 +134,9 @@ The project also demonstrates the practical integration of frontend technologies
 ### Dashboard
 ![Placement Tracker Dashboard](screenshots/dashboard-light-theme.png)
 
+### Dark Theme
+![Dark Theme](screenshots/dashboard.png)
+
 ### My Applications
 ![My Applications](screenshots/my-applications.png)
 
@@ -143,5 +146,4 @@ The project also demonstrates the practical integration of frontend technologies
 ### Analytics
 ![Placement Analytics](screenshots/analytics.png)
 
-### Dark Theme
-![Dark Theme](screenshots/dashboard.png)
+
